@@ -26,6 +26,8 @@ in
   languages.javascript = {
     enable = true;
 
+    package = pkgs.nodejs_26;
+
     bun = {
       enable = true;
       package = pkgs.bun;
