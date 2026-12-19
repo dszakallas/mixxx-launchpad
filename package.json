@@ -22,7 +22,7 @@
     "@rollup/plugin-commonjs": "^29.0.0",
     "@rollup/plugin-json": "^6.1.0",
     "@rollup/plugin-node-resolve": "^16.0.1",
-    "@semantic-release/exec": "^7.0.0",
+    "@semantic-release/exec": "^8.0.0",
     "@types/ejs": "^3.1.5",
     "@types/node": "^26.0.0",
     "@typescript-eslint/eslint-plugin": "^8.29.0",
